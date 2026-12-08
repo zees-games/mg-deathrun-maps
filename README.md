@@ -64,3 +64,11 @@ The models, textures, animations, sounds and maps in this pack are improved auto
 ## Licence
 
 MIT, see [LICENSE](LICENSE). The converted courses keep the licences listed above.
+
+## Status: work in progress
+
+This repository is still a big work in progress and in active development. A lot already works, but it is not ready for general release or use yet: expect rough edges, crashes and breaking changes. No dates are promised.
+
+- Maps are imported and converted progressively, so some are rough (geometry, textures, entities) and quality keeps improving; see the quality note above.
+- It is meant for games built on GameSpice (see [gs-bootstrap](https://github.com/gamespice-platform/bootstrap)) and is one part of a very large codebase: many addons and many games, which is a big part of why things take time to finish and polish.
+- Report problems on the [issue tracker](https://github.com/zees-games/mg-deathrun-maps/issues).
