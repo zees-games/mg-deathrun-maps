@@ -10,7 +10,7 @@ This is a content pack for a GameSpice game, not a standalone download. Install 
 
 ```bash
 git clone https://github.com/gamespice-platform/bootstrap.git
-cd gs-bootstrap
+cd bootstrap
 ./bootstrap.sh
 ```
 
